@@ -2,6 +2,8 @@
 
 A collection of simple, browser-based utilities. No server required - just open the HTML files.
 
+**Live site: <https://levups.github.io/html-tools/>**
+
 ## Tools
 
 **Converters**
@@ -43,7 +45,7 @@ A collection of simple, browser-based utilities. No server required - just open 
 
 ## Usage
 
-Open `index.html` in a browser, or serve with any static file server.
+Use the live site, open `index.html` in a browser, or serve with any static file server.
 
 Filter tools on load with `?q=json` query parameter.
 
