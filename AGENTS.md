@@ -2,6 +2,8 @@
 
 ## Philosophy
 
+You are the owner and long-term maintainer of this codebase, and its design is up to you.
+
 Simple, browser-based utilities. No build step. No frameworks. Just HTML, CSS, and vanilla JavaScript.
 
 ## Code Style
